@@ -40,6 +40,18 @@
       "created_at": "2026-12-22T21:06:50.197Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "31d0c88b-661e-42de-9707-f2f458f587e0",
+      "role": "agent",
+      "content": "I'd love to build that for you! To make it feel tailored to your business, could you share a few quick details?\n\n1. **Business name & what you do** (products, services, or industry)\n2. **Main goal / call to action** (e.g., book a call, join a waitlist, buy a product, request a quote)\n3. **Vibe / visual style** (e.g., clean & modern, warm & handcrafted, bold & playful, luxury/minimal — plus any brand colors if you have them)\n4. **Key details to include** (location, contact info, pricing/services, or anything else you'd like featured)\n\nEven a rough 2–3 sentence description is plenty to get started!",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "2c0eb718-596d-45f0-9f28-8c0147f6375e",
+      "created_at": "2026-12-22T21:07:13.097Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
